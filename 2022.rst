@@ -1,0 +1,16 @@
+DIPY Workshop 2022
+==================
+
+**March 21–25, 2022 · Online**
+
+The five-day program combined diffusion MRI theory with demonstrations in
+DIPY. For example, the first day's demo covered Gibbs ringing suppression
+and Patch2Self denoising. The second day explored reconstruction and
+microstructure models, including spherical deconvolution and correlation
+tensor imaging.
+
+Archive
+-------
+
+* `Full workshop schedule (PDF) <https://mail.python.org/archives/list/fury@python.org/message/UGM5CJMLFPSDTIY2MBEWYBJ3IMQHKIF6/attachment/6/DIPYWorkshop2022ScheduleV1.pdf>`_
+* `Workshop announcement <https://mail.python.org/archives/list/fury@python.org/thread/KFMTTB73FPWK6Z3UOIE2ONQDMAOHCQYG/>`_

@@ -1,0 +1,15 @@
+DIPY Workshop 2021
+==================
+
+**March 15–19, 2021 · Online**
+
+The workshop paired recorded lessons with live question-and-answer sessions.
+Participants could bring their own diffusion MRI data to a data accelerator
+or work on DIPY features during a coding sprint. The March 17 discussion
+covered tractography, connectivity, multidimensional encoding, and deep learning.
+
+Archive
+-------
+
+* `Workshop announcement and flyer <https://mail.python.org/archives/list/fury@python.org/thread/WJ4EFHJ6I42ZLNCAWKKVPVBA4ZMNSXIQ/>`_
+* `Daily workshop updates from the DIPY team <https://mail.python.org/archives/list/dipy@python.org/2021/3/>`_
