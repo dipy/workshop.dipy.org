@@ -1,0 +1,304 @@
+.. raw:: html
+
+   <link rel="stylesheet" href="_static/css/workshop.css"/>
+
+.. title:: DIPY Workshop 2021
+
+.. meta::
+   :description: Speakers and daily program of the 2021 online DIPY Workshop.
+
+.. raw:: html
+
+   <section class="home" id="home" aria-label="DIPY Workshop 2021">
+     <div class="gradient"></div>
+     <div class="simpleslide100"><div class="simpleslide100-item bg-img1" style="opacity: 1; background-image: url('_static/images/patch2self_1.png');"></div></div>
+     <div class="content-section">
+       <h1 class="content-title l1-txt1 p-b-10">DIPY WORKSHOP 2021</h1>
+       <div class="speaker-divider m-b-40"></div>
+       <p class="m2-txt2 p-b-25">Online Edition</p>
+       <p class="m2-txt3 p-b-10">March 15–19, 2021</p>
+       <p class="m2-txt4">Hosted from Bloomington, Indiana</p>
+     </div>
+   </section>
+
+About
+=====
+
+The 2021 DIPY Workshop was held online over five days. A free registration tier was available.
+
+The data accelerator offered hands-on help with data analysis. Daily live Q&A
+sessions complemented the educational recordings, and the last two days included
+a coding sprint. See the `organizers’ daily announcements <https://mail.python.org/archives/list/dipy%40python.org/2021/3/>`_.
+
+The speaker roles and affiliations below are those published for this edition.
+
+Speakers
+========
+
+.. workshop-speakers::
+   :template: _templates/speaker_template.html
+
+   .. workshop-speaker::
+      :name: Eleftherios Garyfallidis
+      :image: garyfallidis.jpg
+      :title: Chair, DIPY Founder & Lead Developer
+      :affiliation: Indiana University
+
+   .. workshop-speaker::
+      :name: Ariel Rokem
+      :image: rokem.jpg
+      :title: Associate DIPY Lead
+      :affiliation: eScience Institute, University of Washington, Seattle
+
+   .. workshop-speaker::
+      :name: Maxime Descoteaux
+      :image: descoteaux.jpeg
+      :title: DIPY Scientific Advisor
+      :affiliation: University of Sherbrooke, QC, CA
+
+   .. workshop-speaker::
+      :name: Jennifer A McNab
+      :title:
+      :affiliation: Department of Radiology, Stanford University, Stanford, California, USA
+
+   .. workshop-speaker::
+      :name: Gabriel Girard
+      :image: girard.png
+      :title: CIBM & CHUV & EPFL
+      :affiliation: Lausanne, CH
+
+   .. workshop-speaker::
+      :name: Susie Yi Huang
+      :title:
+      :affiliation: Department of Radiology, Massachusetts General Hospital, Boston, USA
+
+   .. workshop-speaker::
+      :name: Jaroslaw Harezlak
+      :image: jarek.jpeg
+      :title: DIPY Advisor on Statistics
+      :affiliation: Indiana University
+
+   .. workshop-speaker::
+      :name: Eduardo Castro
+      :image: eduardo.jpg
+      :title: Healthcare and Life Sciences Research
+      :affiliation: IBM T.J. Watson Research Center
+
+   .. workshop-speaker::
+      :name: Rafael Neto Henriques
+      :image: henriques.jpeg
+      :title: Champalimaud Research
+      :affiliation: Champalimaud Centre for the Unknown, PT
+
+   .. workshop-speaker::
+      :name: Wei Tang
+      :image: wei.jpeg
+      :title:
+      :affiliation: Indiana University
+
+   .. workshop-speaker::
+      :name: Hu Cheng
+      :title: Psychological and Brain Sciences
+      :affiliation: Indiana University
+
+   .. workshop-speaker::
+      :name: Alonso Ramirez Manzanares
+      :title:
+      :affiliation: CIMAT
+
+   .. workshop-speaker::
+      :name: Julio Villalon
+      :title:
+      :affiliation: Imaging Genetics Center, Institute for Neuro Imaging and Informatics, USC
+
+   .. workshop-speaker::
+      :name: Gregory R. Lee
+      :title:
+      :affiliation: Quansight
+
+   .. workshop-speaker::
+      :name: Daniel Moyer
+      :image: moyer.jpg
+      :title:
+      :affiliation: CSAIL, Massachusetts Institute of Technology, MA
+
+   .. workshop-speaker::
+      :name: François Rheault
+      :title:
+      :affiliation: Vanderbilt University
+
+   .. workshop-speaker::
+      :name: Etienne St-Onge
+      :title:
+      :affiliation: Université de Sherbrooke
+
+   .. workshop-speaker::
+      :name: Jon Haitz Legarreta Gorroño
+      :image: JHLegarreta.jpg
+      :title:
+      :affiliation: University of Sherbrooke Connectivity Imaging Lab
+
+   .. workshop-speaker::
+      :name: Serge Koudoro
+      :image: serge.png
+      :title: DIPY Release Manager
+      :affiliation: Indiana University
+
+   .. workshop-speaker::
+      :name: Shreyas Fadnavis
+      :image: Fadnavis.jpeg
+      :title:
+      :affiliation: Indiana University
+
+   .. workshop-speaker::
+      :name: Bramsh Qamar Chandio
+      :image: Chandio.jpeg
+      :title:
+      :affiliation: Indiana University
+
+   .. workshop-speaker::
+      :name: Javier Guaje
+      :image: javier.png
+      :title:
+      :affiliation: Indiana University
+
+   .. workshop-speaker::
+      :name: Jong Sung Park
+      :image: jspark.jpeg
+      :title:
+      :affiliation: Indiana University
+
+Schedule
+========
+
+The archived public program lists the following presentations in order but does
+not give a starting time for each talk.
+
+.. workshop-schedule::
+
+   .. workshop-timeline::
+      :title: Day 1
+      :date: Monday, March 15
+
+      .. workshop-timeline-item::
+         :title: Overview & Introduction to new Interfaces
+         :speaker: Eleftherios Garyfallidis & Javier Guaje
+
+      .. workshop-timeline-item::
+         :title: Introduction to computational anatomy
+         :speaker: François Rheault & Wei Tang
+
+      .. workshop-timeline-item::
+         :title: Diffusion Tensor Imaging
+         :speaker: Ariel Rokem
+         :image: rokem.jpg
+
+      .. workshop-timeline-item::
+         :title: Diffusion Kurtosis Imaging
+         :speaker: Rafael Neto Henriques
+         :image: henriques.jpeg
+
+      .. workshop-timeline-item::
+         :title: Denoising
+         :speaker: Shreyas Fadnavis
+         :image: Fadnavis.jpeg
+
+   .. workshop-timeline::
+      :title: Day 2
+      :date: Tuesday, March 16
+
+      .. workshop-timeline-item::
+         :title: A tour of spherical harmonics-based local reconstruction techniques in DIPY
+         :speaker: Maxime Descoteaux
+         :image: descoteaux.jpeg
+
+      .. workshop-timeline-item::
+         :title: Microstructure modeling theory and practice
+         :speaker: Rafael Neto Henriques
+         :image: henriques.jpeg
+
+      .. workshop-timeline-item::
+         :title: Dictionary based methods for brain microstructure estimation
+         :speaker: Alonso Ramirez
+
+      .. workshop-timeline-item::
+         :title: Motion Correction & Image Registration
+         :speaker: Serge Koudoro
+         :image: serge.png
+
+   .. workshop-timeline::
+      :title: Day 3
+      :date: Wednesday, March 17
+
+      .. workshop-timeline-item::
+         :title: Diffusion Tractography
+         :speaker: Gabriel Girard & Etienne St-Onge
+
+      .. workshop-timeline-item::
+         :title: Multidimensional Diffusion Encodings
+         :speaker: Jennifer A McNab
+
+      .. workshop-timeline-item::
+         :title: Deep Learning in Medical Imaging (Intro, Segmentation, Registration)
+         :speaker: Jon Haitz Legarreta Gorroño, Javier Guaje, Bramsh Qamar Chandio, Jong Sung Park, Shreyas Fadnavis
+
+   .. workshop-timeline::
+      :title: Day 4
+      :date: Thursday, March 18
+
+      .. workshop-timeline-item::
+         :title: Automatic segmentation of bundles
+         :speaker: Eleftherios Garyfallidis
+         :image: garyfallidis.jpg
+
+      .. workshop-timeline-item::
+         :title: Tractometry
+         :speaker: Bramsh Qamar Chandio
+         :image: Chandio.jpeg
+
+      .. workshop-timeline-item::
+         :title: Statistical analysis and group analysis
+         :speaker: Jaroslaw Harezlak
+         :image: jarek.jpeg
+
+      .. workshop-timeline-item::
+         :title: Acquisitions and High Field Diffusion MRI HCP 2.0
+         :speaker: Susie Huang
+
+      .. workshop-timeline-item::
+         :title: Tissue classification
+         :speaker: Hu Cheng, Julio Villalon
+
+   .. workshop-timeline::
+      :title: Day 5
+      :date: Friday, March 19
+
+      .. workshop-timeline-item::
+         :title: IVIM and stochastic optimization
+         :speaker: Shreyas Fadnavis
+         :image: Fadnavis.jpeg
+
+      .. workshop-timeline-item::
+         :title: Data harmonization
+         :speaker: Daniel Moyer
+         :image: moyer.jpg
+
+      .. workshop-timeline-item::
+         :title: Tractometry II
+         :speaker: Ariel Rokem
+         :image: rokem.jpg
+
+      .. workshop-timeline-item::
+         :title: GPU Acceleration
+         :speaker: Gregory R. Lee
+
+      .. workshop-timeline-item::
+         :title: Clinical Insights from Brain Imaging using Predictive Modeling: Huntington’s Disease as a Case Study
+         :speaker: Eduardo Castro
+         :image: eduardo.jpg
+
+Archive sources
+===============
+
+- `Original workshop page <https://web.archive.org/web/20210312235748/https://dipy.org/workshops/dipy-workshop-2021>`_ (speakers, affiliations and event details).
+- `Workshop announcements <https://mail.python.org/archives/list/dipy%40python.org/2021/3/>`_ (daily activities).
