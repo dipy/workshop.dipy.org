@@ -1,0 +1,36 @@
+/* Workshop sections already reserve space for the sticky navbar. */
+html {
+  scroll-padding-top: 0;
+}
+
+/* Keep historical hero text legible over the original workshop artwork. */
+@media only screen and (max-width: 600px) {
+  .workshop-archive .gradient {
+    background-color: rgba(0, 0, 0, 0.65);
+  }
+}
+
+/* A single session can list an entire panel in one badge. */
+.timeline-speaker-wrapper .avatar-wrapper {
+  height: auto;
+  min-height: 30px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+.timeline-speaker-wrapper .avatar {
+  flex-shrink: 0;
+  margin-block: -5px;
+}
+
+.timeline-speaker-wrapper .avatar-name {
+  min-width: 0;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* Bootstrap's disabled rule overrides the workshop's orange button. */
+.payment-card .register-btn:disabled {
+  background-color: #fc7f0c;
+  opacity: 1;
+}

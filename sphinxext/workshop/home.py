@@ -80,6 +80,7 @@ class HomeDirective(SphinxDirective):
     optional_arguments = 0
     final_argument_whitespace = True
     option_spec = {
+        "archived": directives.flag,
         "template": directives.unchanged_required,  # Template path is required
         "codename": directives.unchanged,  # Optional codename for the workshop
         "reg_start_date": directives.unchanged,  # Optional registration start date
@@ -110,16 +111,21 @@ class HomeDirective(SphinxDirective):
 
         template_path = self.options.get("template", "_templates/home_template.html")
 
-        start_date = parse_date(self.options.get("start_date", ""))
-        end_date = parse_date(self.options.get("end_date", ""))
+        archived = "archived" in self.options
+        date_format = "%Y-%m-%d" if archived else "%Y-%m-%d %H:%M"
+        start_date = parse_date(self.options["start_date"], date_format)
+        end_date = parse_date(self.options["end_date"], date_format)
 
-        iso_start_date = convert_to_iso(self.options.get("start_date", ""))
-        iso_reg_start_date = convert_to_iso(self.options.get("reg_start_date", ""))
+        iso_start_date = (
+            None if archived else convert_to_iso(self.options["start_date"])
+        )
+        reg_date = self.options.get("reg_start_date")
+        iso_reg_start_date = convert_to_iso(reg_date) if reg_date else None
 
         from datetime import datetime
 
         now = datetime.now()
-        reg_start = parse_date(self.options.get("reg_start_date", ""))
+        reg_start = parse_date(reg_date) if reg_date else None
         registration_state = "open"
         if reg_start and now < reg_start:
             registration_state = "pre-registration"
@@ -129,6 +135,7 @@ class HomeDirective(SphinxDirective):
         env.workshop_registration_state = registration_state
 
         workshop_info = {
+            "archived": archived,
             "codename": self.options.get("codename", ""),
             "dates": format_date_range(start_date, end_date),
             "location": self.options.get("location", ""),

@@ -76,6 +76,7 @@
     }
 
     function updateCarousel() {
+        if (!scheduleGrid || !prevButton || !nextButton) return;
         if (!isMobile()) {
             scheduleGrid.style.transform = '';
             return;

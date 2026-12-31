@@ -1,4 +1,4 @@
-<section class="home" id="home">
+<section class="home{% if workshop.archived %} workshop-archive{% endif %}" id="home">
     <div class="gradient"></div>
     <div class="simpleslide100">
         {% for bg in home_slides %}
@@ -14,6 +14,10 @@
         <h5 class="m2-txt2 p-b-25">{{workshop.codename}}</h5>
         <p class="m2-txt3 p-b-10">{{ workshop.dates }}</p>
         <p class="m2-txt4 p-b-48">{{workshop.location}}</p>
+        {% if workshop.archived %}
+        <p class="m2-txt5-light p-b-48">{{ workshop.team_location }}</p>
+        <small class="m2-txt1 p-b-25"><b class="m2-txt2">Registration</b> is closed.</small>
+        {% else %}
         <p class="m2-txt5-light p-b-48">Managed by: GRG, {{workshop.team_location}}</p>
 
         <small id="countdown-stop" style="display: none" class="m2-txt1 p-b-25">
@@ -78,10 +82,12 @@
                 <span class="text">Seconds</span>
             </div>
         </div>
+        {% endif %}
     </div>
 
     <script>
         setupHomeCarouselLegacy(".simpleslide100", ".simpleslide100-item");
+        {% if not workshop.archived %}
         initializeClock("countdown", "{{ workshop.reg_start_date }}", "{{ workshop.start_date }}", []);
         initializeClock("reg-countdown", 0, "{{ workshop.reg_start_date }}", []);
         setTimeout(() => {
@@ -91,5 +97,6 @@
                 "countdown-stop",
                 "<b class='m2-txt2'>Workshop</b> has been ended. <br/> See you next year!");
          }, 1000);
+        {% endif %}
     </script>
 </section>

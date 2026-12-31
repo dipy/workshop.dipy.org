@@ -1,39 +1,43 @@
 .. raw:: html
 
    <link rel="stylesheet" href="_static/css/workshop.css"/>
+   <link rel="stylesheet" href="_static/css/archives.css"/>
 
 .. title:: DIPY Workshop 2021
 
 .. meta::
    :description: Speakers and daily program of the 2021 online DIPY Workshop.
 
-.. raw:: html
+.. workshop-home::
+   :year: 2021
+   :codename: Online Edition
+   :archived:
+   :start_date: 2021-03-15
+   :end_date: 2021-03-19
+   :location: Online
+   :team_location: Bloomington, Indiana
 
-   <section class="home" id="home" aria-label="DIPY Workshop 2021">
-     <div class="gradient"></div>
-     <div class="simpleslide100"><div class="simpleslide100-item bg-img1" style="opacity: 1; background-image: url('_static/images/patch2self_1.png');"></div></div>
-     <div class="content-section">
-       <h1 class="content-title l1-txt1 p-b-10">DIPY WORKSHOP 2021</h1>
-       <div class="speaker-divider m-b-40"></div>
-       <p class="m2-txt2 p-b-25">Online Edition</p>
-       <p class="m2-txt3 p-b-10">March 15–19, 2021</p>
-       <p class="m2-txt4">Hosted from Bloomington, Indiana</p>
-     </div>
-   </section>
+   .. workshop-home-slide:: _static/images/patch2self_1.png
+      :alt: Patch2Self denoising
 
+   .. workshop-home-slide:: _static/images/buan.png
+      :alt: Bundle analytics
+
+#####
 About
-=====
+#####
 
-The 2021 DIPY Workshop was held online over five days. A free registration tier was available.
+.. workshop-about::
+   :template: _templates/about_template.html
+   :watermark_image_url: _static/images/dipy-watermark.svg
+   :note_name: DIPY Team
 
-The data accelerator offered hands-on help with data analysis. Daily live Q&A
-sessions complemented the educational recordings, and the last two days included
-a coding sprint. See the `organizers’ daily announcements <https://mail.python.org/archives/list/dipy%40python.org/2021/3/>`_.
+   The 2021 DIPY Workshop was a free, five-day online event chaired by Eleftherios Garyfallidis.
+   The workshop was open to academic, clinical and industry participants in neuroscience and neuroengineering.
 
-The speaker roles and affiliations below are those published for this edition.
-
+########
 Speakers
-========
+########
 
 .. workshop-speakers::
    :template: _templates/speaker_template.html
@@ -58,6 +62,7 @@ Speakers
 
    .. workshop-speaker::
       :name: Jennifer A McNab
+      :image: mcnab.jpg
       :title:
       :affiliation: Department of Radiology, Stanford University, Stanford, California, USA
 
@@ -69,12 +74,13 @@ Speakers
 
    .. workshop-speaker::
       :name: Susie Yi Huang
+      :image: huang.jpg
       :title:
       :affiliation: Department of Radiology, Massachusetts General Hospital, Boston, USA
 
    .. workshop-speaker::
       :name: Jaroslaw Harezlak
-      :image: jarek.jpeg
+      :image: jarek-archived.jpeg
       :title: DIPY Advisor on Statistics
       :affiliation: Indiana University
 
@@ -86,7 +92,7 @@ Speakers
 
    .. workshop-speaker::
       :name: Rafael Neto Henriques
-      :image: henriques.jpeg
+      :image: henriques-archived.jpeg
       :title: Champalimaud Research
       :affiliation: Champalimaud Centre for the Unknown, PT
 
@@ -98,21 +104,25 @@ Speakers
 
    .. workshop-speaker::
       :name: Hu Cheng
+      :image: cheng.jpg
       :title: Psychological and Brain Sciences
       :affiliation: Indiana University
 
    .. workshop-speaker::
       :name: Alonso Ramirez Manzanares
+      :image: ramirez-manzanares.jpg
       :title:
       :affiliation: CIMAT
 
    .. workshop-speaker::
       :name: Julio Villalon
+      :image: villalon.jpg
       :title:
       :affiliation: Imaging Genetics Center, Institute for Neuro Imaging and Informatics, USC
 
    .. workshop-speaker::
       :name: Gregory R. Lee
+      :image: https://www.cincinnatichildrens.org/-/media/cincinnati%20childrens/global%20shared/biographies/l/lee-greg.jpg?mw=220&hash=A0C41E6385EA17A865CC6DF4F10323DF4EA0377D
       :title:
       :affiliation: Quansight
 
@@ -124,11 +134,13 @@ Speakers
 
    .. workshop-speaker::
       :name: François Rheault
+      :image: rheault.jpg
       :title:
       :affiliation: Vanderbilt University
 
    .. workshop-speaker::
       :name: Etienne St-Onge
+      :image: st-onge.jpg
       :title:
       :affiliation: Université de Sherbrooke
 
@@ -146,13 +158,13 @@ Speakers
 
    .. workshop-speaker::
       :name: Shreyas Fadnavis
-      :image: Fadnavis.jpeg
+      :image: fadnavis-2021.jpg
       :title:
       :affiliation: Indiana University
 
    .. workshop-speaker::
       :name: Bramsh Qamar Chandio
-      :image: Chandio.jpeg
+      :image: chandio-archived.jpg
       :title:
       :affiliation: Indiana University
 
@@ -168,17 +180,57 @@ Speakers
       :title:
       :affiliation: Indiana University
 
-Schedule
-========
+####
+Why?
+####
 
-The archived public program lists the following presentations in order but does
-not give a starting time for each talk.
+.. workshop-why::
+   :template: _templates/why_template.html
+   :subtitle: How participants worked with the DIPY team
+
+   .. workshop-why-item::
+      :title: Data accelerator
+
+      Participants could analyze their own data with DIPY developers.
+
+   .. workshop-why-item::
+      :title: Daily Q&A
+
+      Participants could ask scientific questions each day.
+
+   .. workshop-why-item::
+      :title: Workshop materials
+
+      Free registration included access to all workshop materials and community support.
+
+##########
+Highlights
+##########
+
+.. carousel::
+   :template: _templates/swipe_carousel.html
+
+   .. carousel-item::
+      :image: _static/images/patch2self_1.png
+      :title: Denoising
+      :description: Removing noise from diffusion MRI
+
+   .. carousel-item::
+      :image: _static/images/buan.png
+      :title: Tractometry
+      :description: Measuring white matter bundles
+
+########
+Schedule
+########
 
 .. workshop-schedule::
 
    .. workshop-timeline::
       :title: Day 1
-      :date: Monday, March 15
+      :subtitle: Preprocessing
+      :date: 2021-03-15
+      :template: _templates/schedule_template.html
 
       .. workshop-timeline-item::
          :title: Overview & Introduction to new Interfaces
@@ -196,16 +248,18 @@ not give a starting time for each talk.
       .. workshop-timeline-item::
          :title: Diffusion Kurtosis Imaging
          :speaker: Rafael Neto Henriques
-         :image: henriques.jpeg
+         :image: henriques-archived.jpeg
 
       .. workshop-timeline-item::
          :title: Denoising
          :speaker: Shreyas Fadnavis
-         :image: Fadnavis.jpeg
+         :image: fadnavis-2021.jpg
 
    .. workshop-timeline::
       :title: Day 2
-      :date: Tuesday, March 16
+      :subtitle: Reconstruction
+      :date: 2021-03-16
+      :template: _templates/schedule_template.html
 
       .. workshop-timeline-item::
          :title: A tour of spherical harmonics-based local reconstruction techniques in DIPY
@@ -215,11 +269,12 @@ not give a starting time for each talk.
       .. workshop-timeline-item::
          :title: Microstructure modeling theory and practice
          :speaker: Rafael Neto Henriques
-         :image: henriques.jpeg
+         :image: henriques-archived.jpeg
 
       .. workshop-timeline-item::
          :title: Dictionary based methods for brain microstructure estimation
-         :speaker: Alonso Ramirez
+         :speaker: Alonso Ramirez Manzanares
+         :image: ramirez-manzanares.jpg
 
       .. workshop-timeline-item::
          :title: Motion Correction & Image Registration
@@ -228,7 +283,9 @@ not give a starting time for each talk.
 
    .. workshop-timeline::
       :title: Day 3
-      :date: Wednesday, March 17
+      :subtitle: Tractography
+      :date: 2021-03-17
+      :template: _templates/schedule_template.html
 
       .. workshop-timeline-item::
          :title: Diffusion Tractography
@@ -237,6 +294,7 @@ not give a starting time for each talk.
       .. workshop-timeline-item::
          :title: Multidimensional Diffusion Encodings
          :speaker: Jennifer A McNab
+         :image: mcnab.jpg
 
       .. workshop-timeline-item::
          :title: Deep Learning in Medical Imaging (Intro, Segmentation, Registration)
@@ -244,7 +302,9 @@ not give a starting time for each talk.
 
    .. workshop-timeline::
       :title: Day 4
-      :date: Thursday, March 18
+      :subtitle: Tractometry
+      :date: 2021-03-18
+      :template: _templates/schedule_template.html
 
       .. workshop-timeline-item::
          :title: Automatic segmentation of bundles
@@ -254,16 +314,17 @@ not give a starting time for each talk.
       .. workshop-timeline-item::
          :title: Tractometry
          :speaker: Bramsh Qamar Chandio
-         :image: Chandio.jpeg
+         :image: chandio-archived.jpg
 
       .. workshop-timeline-item::
          :title: Statistical analysis and group analysis
          :speaker: Jaroslaw Harezlak
-         :image: jarek.jpeg
+         :image: jarek-archived.jpeg
 
       .. workshop-timeline-item::
          :title: Acquisitions and High Field Diffusion MRI HCP 2.0
-         :speaker: Susie Huang
+         :speaker: Susie Yi Huang
+         :image: huang.jpg
 
       .. workshop-timeline-item::
          :title: Tissue classification
@@ -271,12 +332,14 @@ not give a starting time for each talk.
 
    .. workshop-timeline::
       :title: Day 5
-      :date: Friday, March 19
+      :subtitle: Mixed Topics
+      :date: 2021-03-19
+      :template: _templates/schedule_template.html
 
       .. workshop-timeline-item::
          :title: IVIM and stochastic optimization
          :speaker: Shreyas Fadnavis
-         :image: Fadnavis.jpeg
+         :image: fadnavis-2021.jpg
 
       .. workshop-timeline-item::
          :title: Data harmonization
@@ -291,14 +354,93 @@ not give a starting time for each talk.
       .. workshop-timeline-item::
          :title: GPU Acceleration
          :speaker: Gregory R. Lee
+         :image: https://www.cincinnatichildrens.org/-/media/cincinnati%20childrens/global%20shared/biographies/l/lee-greg.jpg?mw=220&hash=A0C41E6385EA17A865CC6DF4F10323DF4EA0377D
 
       .. workshop-timeline-item::
          :title: Clinical Insights from Brain Imaging using Predictive Modeling: Huntington’s Disease as a Case Study
          :speaker: Eduardo Castro
          :image: eduardo.jpg
 
-Archive sources
-===============
+############
+Registration
+############
 
-- `Original workshop page <https://web.archive.org/web/20210312235748/https://dipy.org/workshops/dipy-workshop-2021>`_ (speakers, affiliations and event details).
-- `Workshop announcements <https://mail.python.org/archives/list/dipy%40python.org/2021/3/>`_ (daily activities).
+.. pricing-list::
+   :title: Registration and sponsorship
+   :subtitle: Registration is closed. Bronze, Silver and Gold were optional sponsorships.
+   :columns: 4
+   :closed:
+
+   .. pricing-item::
+      :name: Free
+      :price: 0
+
+      - Five-day workshop
+      - Workshop materials
+      - Community support
+
+   .. pricing-item::
+      :name: Bronze
+      :price: 399
+
+      - Free registration benefits
+      - Two weeks of exclusive support after the workshop
+
+   .. pricing-item::
+      :name: Silver
+      :price: 799
+
+      - Free registration benefits
+      - One month of exclusive support after the workshop
+
+   .. pricing-item::
+      :name: Gold
+      :price: 1490
+
+      - Free registration benefits
+      - Three months of exclusive support after the workshop
+
+For sponsorship inquiries, the workshop listed admins@dipy.org.
+
+--------
+Sponsors
+--------
+
+.. grid:: 1 2 2 4
+   :gutter: 3
+
+   .. grid-item::
+      :class: flex-c
+
+      .. image:: _static/images/NIH_NIBIB_Master_Logo_2Color.jpg
+         :alt: National Institute of Biomedical Imaging and Bioengineering (NIH)
+         :class: participant-logo
+
+   .. grid-item::
+      :class: flex-c
+
+      .. image:: _static/images/sponsors/sice.png
+         :alt: Indiana University School of Informatics, Computing, and Engineering
+         :class: participant-logo
+
+   .. grid-item::
+      :class: flex-c
+
+      .. image:: _static/images/ise.png
+         :alt: Indiana University Intelligent Systems Engineering
+         :class: participant-logo
+
+   .. grid-item::
+      :class: flex-c
+
+      .. image:: _static/images/dipy-logo.png
+         :alt: DIPY
+         :class: participant-logo
+
+#######
+Contact
+#######
+
+Contact us for more information by sending an email at dipy@python.org
+
+or joining our interactive chatroom at https://gitter.im/dipy/dipy
