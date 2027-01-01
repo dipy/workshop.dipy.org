@@ -8,3 +8,5 @@
    2025.rst
    2024.rst
    2023.rst
+   DIPY Workshop 2022 <2022.rst>
+   DIPY Workshop 2021 <2021.rst>

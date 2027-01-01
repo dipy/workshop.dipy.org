@@ -50,6 +50,7 @@ function createCustomNavbar() {
 }
 
 function createNavbarFromElements(h1Elements) {
+    const archivePage = document.querySelector(".workshop-archive") !== null;
     // Find the navbar or create one
     let navbarCenter = document.querySelector(
         ".navbar-header-items__center .navbar-item"
@@ -66,9 +67,10 @@ function createNavbarFromElements(h1Elements) {
     if (!navList) return;
     navList.innerHTML = ""; // Clear existing items
     const sidebarNavList = sidebarCenter ? sidebarCenter.querySelector(".navbar-nav") : null;
+    if (archivePage && sidebarNavList) sidebarNavList.innerHTML = "";
     h1Elements.forEach((h1) => {
         // Create ID for the section if it doesn't exist
-        if (!h1.id) {
+        if (!h1.id && !archivePage) {
             // Generate ID from text content
             const text = h1.textContent.trim().toLowerCase();
             h1.id = text
@@ -83,17 +85,17 @@ function createNavbarFromElements(h1Elements) {
 
         const navLink = document.createElement("a");
         navLink.className = "nav-link";
-        navLink.href = `#${h1.id.includes("dipy") ? "home" : h1.id}`;
+        // Archive headings use their section IDs without duplicating them on h1.
+        const section = archivePage ? h1.closest("section[id]") : null;
+        const targetId = section ? section.id : (h1.id.includes("dipy") ? "home" : h1.id);
+        navLink.href = `#${targetId}`;
         // Remove leading/trailing # and whitespace
         let cleanText = h1.textContent
             .trim()
             .replace(/^#+\s*|\s*#+$/g, "")
             .trim();
         navLink.textContent = cleanText.includes("DIPY") ? "Home" : cleanText;
-        navLink.setAttribute(
-            "data-target",
-            h1.id.includes("dipy") ? "home" : h1.id
-        );
+        navLink.setAttribute("data-target", targetId);
 
         navItem.appendChild(navLink);
         navList.appendChild(navItem);
@@ -126,21 +128,27 @@ function createNavbarContainer() {
 }
 
 function addSmoothScrollHandlers() {
+    const archivePage = document.querySelector(".workshop-archive") !== null;
     // Add click handlers to all navigation links
     const navLinks = document.querySelectorAll(".nav-link");
 
     navLinks.forEach((link) => {
         link.addEventListener("click", function (e) {
-            e.preventDefault();
-
             const targetId = this.getAttribute("data-target");
             const targetElement = document.getElementById(targetId);
 
-            if (targetElement) {
+            if (targetElement && this.getAttribute("href") === `#${targetId}`) {
+                e.preventDefault();
+                if (archivePage) {
+                    this.closest("dialog[open]")?.close();
+                }
                 // Calculate offset for fixed navbar
                 const navbarHeight =
                     document.querySelector(".navbar").offsetHeight || 80;
-                const offsetTop = targetElement.offsetTop - navbarHeight - 20;
+                const targetTop = archivePage
+                    ? targetElement.getBoundingClientRect().top + window.scrollY
+                    : targetElement.offsetTop;
+                const offsetTop = targetTop - navbarHeight - 20;
 
                 window.scrollTo({
                     top: offsetTop,
@@ -156,8 +164,11 @@ function addSmoothScrollHandlers() {
 
 function addScrollSpy() {
     // Add scroll spy to highlight current section
+    const archivePage = document.querySelector(".workshop-archive") !== null;
     const navLinks = document.querySelectorAll(".nav-link");
-    const sections = document.querySelectorAll("section[id]");
+    const sections = document.querySelectorAll(
+        archivePage ? ".bd-article > section[id]" : "section[id]"
+    );
 
     if (sections.length === 0) return;
 
@@ -165,10 +176,20 @@ function addScrollSpy() {
 
     function updateActiveSection() {
         const scrollPos = window.scrollY + 60; // Offset for navbar
+        const archiveOffset = archivePage
+            ? (document.querySelector(".navbar")?.offsetHeight || 60) + 21
+            : 0;
         let current = "";
         let prev = "";
 
         sections.forEach((section) => {
+            if (archivePage) {
+                // Use the same viewport coordinates as the archive links.
+                if (section.getBoundingClientRect().top <= archiveOffset) {
+                    current = section.id;
+                }
+                return;
+            }
             const sectionTop = section.offsetTop;
             const nextSection = section.nextElementSibling;
             const sectionHeight = nextSection
@@ -201,6 +222,14 @@ function addScrollSpy() {
             current = prev;
         }
 
+        // The last section may be too short to reach the navbar.
+        if (
+            archivePage &&
+            window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 1
+        ) {
+            current = sections[sections.length - 1].id;
+        }
+
         // Update active nav link
         navLinks.forEach((link) => {
             link.classList.remove("active");
@@ -220,6 +249,19 @@ function addScrollSpy() {
     }
 
     window.addEventListener("scroll", requestScrollTick, { passive: true });
+    if (archivePage) {
+        requestScrollTick();
+        // A late-loading image can move the section linked from a legacy URL.
+        const target = document.querySelector(".bd-article > section:target");
+        if (target) {
+            window.addEventListener("load", () => {
+                const top = target.getBoundingClientRect().top;
+                if (top >= 0 && top < window.innerHeight) {
+                    target.scrollIntoView({ behavior: "instant" });
+                }
+            }, { once: true });
+        }
+    }
 }
 
 function updateActiveNavLink(activeLink) {

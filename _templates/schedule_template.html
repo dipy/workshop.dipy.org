@@ -44,9 +44,6 @@
                                                         {% set image_src = image_path %}
                                                     {% endif %}
                                                     <img class="avatar" src="{{ image_src }}" alt="{{ item.speaker }}"/>
-                                                {% else %}
-                                                    {# Placeholder image or default avatar - direct static path #}
-                                                    <img class="avatar" src="_static/images/speakers/dipy-all.svg" alt="{{ item.speaker }}"/>
                                                 {% endif %}
                                                 <span class="avatar-name">{{ item.speaker }}</span>
                                             </div>

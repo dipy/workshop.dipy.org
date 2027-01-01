@@ -1,0 +1,678 @@
+.. raw:: html
+
+   <link rel="stylesheet" href="_static/css/workshop.css"/>
+   <link rel="stylesheet" href="_static/css/archives.css"/>
+
+.. title:: DIPY Workshop 2022
+
+.. meta::
+   :description: Speakers and daily program of the 2022 online DIPY Workshop.
+
+.. workshop-home::
+   :year: 2022
+   :codename: Online Edition
+   :archived:
+   :start_date: 2022-03-21
+   :end_date: 2022-03-25
+   :location: Online
+   :team_location: Bloomington, Indiana
+
+   .. workshop-home-slide:: https://raw.githubusercontent.com/dipy/dipy_data/master/Screen_Shot_2022-02-19_at_3.47.06_PM.png
+      :alt: DIPY Workshop 2022 visualization
+
+#####
+About
+#####
+
+.. workshop-about::
+   :template: _templates/about_template.html
+   :watermark_image_url: _static/images/dipy-watermark.svg
+   :note_name: DIPY Team
+
+   The 2022 DIPY Workshop was a free, five-day online event chaired by Eleftherios Garyfallidis.
+   The workshop was open to academic, clinical and industry participants in neuroscience and neuroengineering.
+   The program included live keynotes, Q&A sessions and demonstrations.
+
+########
+Speakers
+########
+
+.. workshop-speakers::
+   :template: _templates/speaker_template.html
+
+   .. workshop-speaker::
+      :name: Eleftherios Garyfallidis
+      :image: garyfallidis.jpg
+      :title: Chair, DIPY Founder & Lead Developer
+      :affiliation: Indiana University
+
+   .. workshop-speaker::
+      :name: Ariel Rokem
+      :image: rokem.jpg
+      :title: Associate DIPY Lead
+      :affiliation: eScience Institute, University of Washington, Seattle
+
+   .. workshop-speaker::
+      :name: Maxime Descoteaux
+      :image: descoteaux.jpeg
+      :title: DIPY Scientific Advisor
+      :affiliation: University of Sherbrooke, QC, CA
+
+   .. workshop-speaker::
+      :name: Gabriel Girard
+      :image: girard.png
+      :title: CIBM & CHUV & EPFL
+      :affiliation: Lausanne, CH
+
+   .. workshop-speaker::
+      :name: Lauren J. O'Donnell
+      :image: odonnell.jpg
+      :title:
+      :affiliation: Harvard Medical School
+
+   .. workshop-speaker::
+      :name: Bennett Landman
+      :image: Bennett.png
+      :title:
+      :affiliation: Vanderbilt University
+
+   .. workshop-speaker::
+      :name: Tom Dela Haije
+      :image: dela-haije.jpg
+      :title:
+      :affiliation: University of Copenhagen
+
+   .. workshop-speaker::
+      :name: Kurt G Schilling
+      :image: schilling.png
+      :title:
+      :affiliation: Vanderbilt University
+
+   .. workshop-speaker::
+      :name: Jaroslaw Harezlak
+      :image: jarek-archived.jpeg
+      :title: DIPY Advisor on Statistics
+      :affiliation: Indiana University
+
+   .. workshop-speaker::
+      :name: Baran Aydogan
+      :image: aydogan.jpg
+      :title:
+      :affiliation: University of Eastern Finland
+
+   .. workshop-speaker::
+      :name: Matt Cieslak
+      :image: cieslak.jpg
+      :title:
+      :affiliation: University of Pennsylvania
+
+   .. workshop-speaker::
+      :name: Erick Jorge Canales-Rodríguez
+      :image: canales-rodriguez.jpg
+      :title:
+      :affiliation: Swiss Federal Institute of Technology Lausanne (EPFL)
+
+   .. workshop-speaker::
+      :name: Leevi Kerkelä
+      :image: kerkela.png
+      :title:
+      :affiliation: University College London
+
+   .. workshop-speaker::
+      :name: Rafael Neto Henriques
+      :image: henriques-archived.jpeg
+      :title: Champalimaud Research
+      :affiliation: Champalimaud Centre for the Unknown, PT
+
+   .. workshop-speaker::
+      :name: Kenji Marshall
+      :image: https://neuroscience.stanford.edu/sites/default/files/styles/scale_and_crop_1_1_sm/public/kenji_1_-_kenji_alexander_yamamura_marshall.jpg?itok=-gv6k_wY
+      :title:
+      :affiliation: McGill University
+
+   .. workshop-speaker::
+      :name: Wei Tang
+      :image: wei.jpeg
+      :title:
+      :affiliation: Indiana University
+
+   .. workshop-speaker::
+      :name: Hu Cheng
+      :image: cheng.jpg
+      :title: Psychological and Brain Sciences
+      :affiliation: Indiana University
+
+   .. workshop-speaker::
+      :name: Julio Villalon
+      :image: villalon.jpg
+      :title: Imaging Genetics Center
+      :affiliation: Institute for Neuro Imaging and Informatics, USC
+
+   .. workshop-speaker::
+      :name: David Romero-Bascones
+      :image: romero-bascones.jpg
+      :title:
+      :affiliation: Mondragon Unibertsitatea
+
+   .. workshop-speaker::
+      :name: François Rheault
+      :image: rheault.jpg
+      :title:
+      :affiliation: Vanderbilt University
+
+   .. workshop-speaker::
+      :name: Etienne St-Onge
+      :image: st-onge.jpg
+      :title:
+      :affiliation: McGill University
+
+   .. workshop-speaker::
+      :name: Serge Koudoro
+      :image: serge.png
+      :title: DIPY Release Manager
+      :affiliation: Indiana University
+
+   .. workshop-speaker::
+      :name: Shreyas Fadnavis
+      :image: fadnavis-2021.jpg
+      :title:
+      :affiliation: Indiana University
+
+   .. workshop-speaker::
+      :name: Bramsh Qamar Chandio
+      :image: chandio-archived.jpg
+      :title:
+      :affiliation: Indiana University
+
+   .. workshop-speaker::
+      :name: Javier Guaje
+      :image: javier.png
+      :title:
+      :affiliation: Indiana University
+
+   .. workshop-speaker::
+      :name: Jong Sung Park
+      :image: jspark.jpeg
+      :title:
+      :affiliation: Indiana University
+
+####
+Why?
+####
+
+.. workshop-why::
+   :template: _templates/why_template.html
+   :subtitle: How participants worked with the DIPY team
+
+   .. workshop-why-item::
+      :title: Data accelerator
+
+      Participants could analyze their own data with DIPY developers.
+
+   .. workshop-why-item::
+      :title: Daily Q&A
+
+      Participants could ask scientific questions each day.
+
+   .. workshop-why-item::
+      :title: Workshop materials
+
+      Free registration included access to all workshop materials and community support.
+
+##########
+Highlights
+##########
+
+.. carousel::
+   :template: _templates/swipe_carousel.html
+
+   .. carousel-item::
+      :image: https://raw.githubusercontent.com/dipy/dipy_data/master/Screen_Shot_2022-02-19_at_3.47.06_PM.png
+      :title: Diffusion Tractography and Connectivity
+      :description: DIPY Workshop 2022
+
+########
+Schedule
+########
+
+.. workshop-schedule::
+
+   .. workshop-timeline::
+      :title: Day 1
+      :subtitle: Preprocessing
+      :date: 2022-03-21
+      :template: _templates/schedule_template.html
+
+      .. workshop-timeline-item::
+         :title: Workshop Overview & Installation Instructions
+         :time: 10:00
+         :speaker: Eleftherios Garyfallidis
+         :image: garyfallidis.jpg
+
+      .. workshop-timeline-item::
+         :title: Visualize your data with DIPY Horizon
+         :time: 10:20
+         :speaker: Javier Guaje
+         :image: javier.png
+
+      .. workshop-timeline-item::
+         :title: Q&A - Installation and Visualization
+         :time: 10:45
+         :speaker: Eleftherios Garyfallidis, Javier Guaje
+
+      .. workshop-timeline-item::
+         :title: Introduction to Computational Neuroanatomy
+         :time: 11:00
+         :speaker: Wei Tang
+         :image: wei.jpeg
+
+      .. workshop-timeline-item::
+         :title: Q&A - Computational neuroanatomy
+         :time: 11:45
+         :speaker: Wei Tang
+         :image: wei.jpeg
+
+      .. workshop-timeline-item::
+         :title: Diffusion Tensor Imaging and Diffusion Kurtosis Imaging
+         :time: 12:00
+         :speaker: Rafael Neto Henriques, Ariel Rokem
+
+      .. workshop-timeline-item::
+         :title: Q&A - DTI and DKI
+         :time: 12:45
+         :speaker: Ariel Rokem, Rafael Neto Henriques
+
+      .. workshop-timeline-item::
+         :title: Denoising
+         :time: 13:00
+         :speaker: Shreyas Fadnavis
+         :image: fadnavis-2021.jpg
+
+      .. workshop-timeline-item::
+         :title: Q&A - Denoising
+         :time: 13:45
+         :speaker: Shreyas Fadnavis
+         :image: fadnavis-2021.jpg
+
+      .. workshop-timeline-item::
+         :title: Keynote Live - Data driven interference in diffusion MRI: Deep learning harmonization of quantitative biomarkers
+         :time: 14:00
+         :speaker: Bennett Landman
+         :image: Bennett.png
+
+      .. workshop-timeline-item::
+         :title: Keynote Q&A - Data Driven Interference in dMRI
+         :time: 14:45
+         :speaker: Bennett Landman
+         :image: Bennett.png
+
+      .. workshop-timeline-item::
+         :title: Ask me Anything on DTI, DKI, Denoising, Preprocessing
+         :time: 15:00
+         :speaker: Rafael Neto Henriques, Wei Tang, Javier Guaje, Eleftherios Garyfallidis, Shreyas Fadnavis, Bennett Landman, Ariel Rokem
+
+      .. workshop-timeline-item::
+         :title: Live Session / Demo / Coding / Help
+         :time: 16:00
+         :speaker:
+
+   .. workshop-timeline::
+      :title: Day 2
+      :subtitle: Reconstruction
+      :date: 2022-03-22
+      :template: _templates/schedule_template.html
+
+      .. workshop-timeline-item::
+         :title: A tour of spherical harmonics-based local reconstruction techniques in DIPY
+         :time: 10:00
+         :speaker: Maxime Descoteaux, Eleftherios Garyfallidis
+
+      .. workshop-timeline-item::
+         :title: Q&A - Reconstruction Model
+         :time: 10:45
+         :speaker: Eleftherios Garyfallidis, Maxime Descoteaux
+
+      .. workshop-timeline-item::
+         :title: Keynote Live - RUMBA-SD
+         :time: 11:00
+         :speaker: Erick Jorge Canales-Rodríguez, Kenji Marshall
+
+      .. workshop-timeline-item::
+         :title: Keynote Q&A - RUMBA-SD
+         :time: 11:45
+         :speaker: Erick Jorge Canales-Rodríguez, Kenji Marshall
+
+      .. workshop-timeline-item::
+         :title: Microstructure Modeling
+         :time: 12:00
+         :speaker: Rafael Neto Henriques
+         :image: henriques-archived.jpeg
+
+      .. workshop-timeline-item::
+         :title: Q&A - Microstructure Modeling
+         :time: 12:45
+         :speaker: Rafael Neto Henriques
+         :image: henriques-archived.jpeg
+
+      .. workshop-timeline-item::
+         :title: Focus on Q-Space Trajectory Imaging (QTI)
+         :time: 13:00
+         :speaker: Leevi Kerkelä, Rafael Neto Henriques
+
+      .. workshop-timeline-item::
+         :title: Q&A - QTI
+         :time: 13:45
+         :speaker: Leevi Kerkelä
+         :image: kerkela.png
+
+      .. workshop-timeline-item::
+         :title: Keynote Live - Optimization constraints for dMRI (QTI+, CSD+, DKI+)
+         :time: 14:00
+         :speaker: Tom Dela Haije
+         :image: dela-haije.jpg
+
+      .. workshop-timeline-item::
+         :title: Keynote Q&A - MAP+, QTI+, CSD+, DKI+, ...
+         :time: 14:45
+         :speaker: Tom Dela Haije
+         :image: dela-haije.jpg
+
+      .. workshop-timeline-item::
+         :title: Ask me anything on Reconstruction and Microstructure Model
+         :time: 15:00
+         :speaker: Maxime Descoteaux, Leevi Kerkelä, Kenji Marshall, Erick Jorge Canales-Rodríguez, Rafael Neto Henriques, Tom Dela Haije, Eleftherios Garyfallidis
+
+      .. workshop-timeline-item::
+         :title: Live Session / Demo / Coding / Help
+         :time: 16:00
+         :speaker:
+
+   .. workshop-timeline::
+      :title: Day 3
+      :subtitle: Tractography
+      :date: 2022-03-23
+      :template: _templates/schedule_template.html
+
+      .. workshop-timeline-item::
+         :title: Diffusion Tractography and Connectivity
+         :time: 10:00
+         :speaker: Etienne St-Onge, Gabriel Girard
+
+      .. workshop-timeline-item::
+         :title: Q&A - Tractography and Connectivity
+         :time: 10:45
+         :speaker: Etienne St-Onge, Gabriel Girard
+
+      .. workshop-timeline-item::
+         :title: Keynote Live - Parallel Transport Tractography
+         :time: 11:00
+         :speaker: Baran Aydogan
+         :image: aydogan.jpg
+
+      .. workshop-timeline-item::
+         :title: Keynote Q&A - Parallel Transport Tractography
+         :time: 11:45
+         :speaker: Baran Aydogan
+         :image: aydogan.jpg
+
+      .. workshop-timeline-item::
+         :title: Understanding Tractography File Formats and Reference Spaces
+         :time: 12:00
+         :speaker: François Rheault
+         :image: rheault.jpg
+
+      .. workshop-timeline-item::
+         :title: Q&A - File Format
+         :time: 12:45
+         :speaker: François Rheault
+         :image: rheault.jpg
+
+      .. workshop-timeline-item::
+         :title: Automatic Segmentation and Registration of Bundles
+         :time: 13:00
+         :speaker: Eleftherios Garyfallidis
+         :image: garyfallidis.jpg
+
+      .. workshop-timeline-item::
+         :title: Q&A - Bundle Registration
+         :time: 13:45
+         :speaker: Eleftherios Garyfallidis
+         :image: garyfallidis.jpg
+
+      .. workshop-timeline-item::
+         :title: Keynote Live - Deep learning for white matter parcellation
+         :time: 14:00
+         :speaker: Lauren J. O'Donnell
+         :image: odonnell.jpg
+
+      .. workshop-timeline-item::
+         :title: Keynote Q&A - Deep learning for white matter parcellation
+         :time: 14:45
+         :speaker: Lauren J. O'Donnell
+         :image: odonnell.jpg
+
+      .. workshop-timeline-item::
+         :title: Ask me Anything - Tractography, Parcellation
+         :time: 15:00
+         :speaker: François Rheault, Etienne St-Onge, Eleftherios Garyfallidis, Lauren J. O'Donnell, Baran Aydogan, Gabriel Girard
+
+      .. workshop-timeline-item::
+         :title: Live Session / Demo / Coding / Help
+         :time: 16:00
+         :speaker:
+
+   .. workshop-timeline::
+      :title: Day 4
+      :subtitle: Tractometry
+      :date: 2022-03-24
+      :template: _templates/schedule_template.html
+
+      .. workshop-timeline-item::
+         :title: Tractometry
+         :time: 10:00
+         :speaker: Bramsh Qamar Chandio
+         :image: chandio-archived.jpg
+
+      .. workshop-timeline-item::
+         :title: Q&A - Tractometry
+         :time: 10:45
+         :speaker: Bramsh Qamar Chandio
+         :image: chandio-archived.jpg
+
+      .. workshop-timeline-item::
+         :title: Statistical analysis and group analysis
+         :time: 11:00
+         :speaker: Jaroslaw Harezlak
+         :image: jarek-archived.jpeg
+
+      .. workshop-timeline-item::
+         :title: Q&A - Statistical Analysis
+         :time: 11:45
+         :speaker: Jaroslaw Harezlak
+         :image: jarek-archived.jpeg
+
+      .. workshop-timeline-item::
+         :title: Population-specific Bundle Atlasing
+         :time: 12:00
+         :speaker: David Romero-Bascones
+         :image: romero-bascones.jpg
+
+      .. workshop-timeline-item::
+         :title: Q&A - Bundle Atlasing
+         :time: 12:45
+         :speaker: David Romero-Bascones
+         :image: romero-bascones.jpg
+
+      .. workshop-timeline-item::
+         :title: BundleWarp, nonrigid registration of white matter tracts
+         :time: 13:00
+         :speaker: Bramsh Qamar Chandio
+         :image: chandio-archived.jpg
+
+      .. workshop-timeline-item::
+         :title: Q&A - Bundle Warp
+         :time: 13:45
+         :speaker: Bramsh Qamar Chandio
+         :image: chandio-archived.jpg
+
+      .. workshop-timeline-item::
+         :title: Keynote Live - Challenges in diffusion MRI tractography
+         :time: 14:00
+         :speaker: Kurt G Schilling
+         :image: schilling.png
+
+      .. workshop-timeline-item::
+         :title: Keynote Q&A - Challenge in dMRI
+         :time: 14:45
+         :speaker: Kurt G Schilling
+         :image: schilling.png
+
+      .. workshop-timeline-item::
+         :title: Ask me Anything on Bundles, Tractometry, Stats, Tissue
+         :time: 15:00
+         :speaker: Jaroslaw Harezlak, Bramsh Qamar Chandio, Hu Cheng, Eleftherios Garyfallidis, Julio Villalon, Kurt G Schilling
+
+      .. workshop-timeline-item::
+         :title: Live Session / Demo / Coding / Help
+         :time: 16:00
+         :speaker:
+
+   .. workshop-timeline::
+      :title: Day 5
+      :subtitle: Mixed Topics
+      :date: 2022-03-25
+      :template: _templates/schedule_template.html
+
+      .. workshop-timeline-item::
+         :title: Motion Correction & Image Registration
+         :time: 10:00
+         :speaker: Serge Koudoro
+         :image: serge.png
+
+      .. workshop-timeline-item::
+         :title: Q&A - Registration
+         :time: 10:45
+         :speaker: Serge Koudoro
+         :image: serge.png
+
+      .. workshop-timeline-item::
+         :title: Removing SoS noise with CNNs
+         :time: 11:00
+         :speaker: Hu Cheng
+         :image: cheng.jpg
+
+      .. workshop-timeline-item::
+         :title: Brain Extraction using V-Net and CRF layers
+         :time: 11:20
+         :speaker: Jong Sung Park
+         :image: jspark.jpeg
+
+      .. workshop-timeline-item::
+         :title: Q&A - Noise and brain Extraction
+         :time: 11:45
+         :speaker: Hu Cheng, Jong Sung Park
+
+      .. workshop-timeline-item::
+         :title: IVIM and Optimization
+         :time: 12:00
+         :speaker: Shreyas Fadnavis
+         :image: fadnavis-2021.jpg
+
+      .. workshop-timeline-item::
+         :title: Q&A - IVIM
+         :time: 12:45
+         :speaker: Shreyas Fadnavis
+         :image: fadnavis-2021.jpg
+
+      .. workshop-timeline-item::
+         :title: Tissue classification
+         :time: 13:00
+         :speaker: Julio Villalon, Hu Cheng
+
+      .. workshop-timeline-item::
+         :title: Q&A - Tissue Classification
+         :time: 13:45
+         :speaker: Julio Villalon, Hu Cheng
+
+      .. workshop-timeline-item::
+         :title: Keynote Live - QSIPrep – Preprocessing pipeline for Diffusion MRI
+         :time: 14:00
+         :speaker: Matt Cieslak
+         :image: cieslak.jpg
+
+      .. workshop-timeline-item::
+         :title: Keynote Q&A - QSIprep
+         :time: 14:45
+         :speaker: Matt Cieslak
+         :image: cieslak.jpg
+
+      .. workshop-timeline-item::
+         :title: Ask me Anything
+         :time: 15:00
+         :speaker: Julio Villalon, Hu Cheng, Shreyas Fadnavis, Matt Cieslak, Serge Koudoro, Jong Sung Park
+
+      .. workshop-timeline-item::
+         :title: Live Session / Demo / Coding / Help
+         :time: 16:00
+         :speaker:
+
+############
+Registration
+############
+
+.. pricing-list::
+   :title: Free registration
+   :subtitle: Registration is closed. The original March 22, 2022 deadline was later listed as March 25.
+   :columns: 3
+   :closed:
+
+   .. pricing-item::
+      :name: Free
+      :price: 0
+
+      - Five-day workshop
+      - Workshop materials
+      - Community support
+
+--------
+Sponsors
+--------
+
+.. grid:: 1 2 2 4
+   :gutter: 3
+
+   .. grid-item::
+      :class: flex-c
+
+      .. image:: _static/images/NIH_NIBIB_Master_Logo_2Color.jpg
+         :alt: National Institute of Biomedical Imaging and Bioengineering (NIH)
+         :class: participant-logo
+
+   .. grid-item::
+      :class: flex-c
+
+      .. image:: _static/images/sponsors/sice.png
+         :alt: Indiana University School of Informatics, Computing, and Engineering
+         :class: participant-logo
+
+   .. grid-item::
+      :class: flex-c
+
+      .. image:: _static/images/ise.png
+         :alt: Indiana University Intelligent Systems Engineering
+         :class: participant-logo
+
+   .. grid-item::
+      :class: flex-c
+
+      .. image:: _static/images/dipy-logo.png
+         :alt: DIPY
+         :class: participant-logo
+
+#######
+Contact
+#######
+
+Contact us for more information by sending an email at dipy@python.org
+
+or joining our interactive chatroom at https://gitter.im/dipy/dipy

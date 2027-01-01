@@ -14,13 +14,13 @@
                     <s class="payment-strike-through">{{ item.currency }}{{ item.discount }}</s>
                     {% endif %}
                     <span>
-                        {{ item.currency }}{{ item.price }} {% if item.discount %}
+                        {{ item.currency }}{{ '%g'|format(item.price) if closed else item.price }} {% if item.discount %}
                         <sup>&ast;</sup>
                         {% endif %}
                     </span>
                 </h4>
                 <div class="payment-benefits">
-                    <p class="m2-txt3 p-b-10">What will be included?</p>
+                    <p class="m2-txt3 p-b-10">{{ 'What was included?' if closed else 'What will be included?' }}</p>
                     <ul class="s2-text3">
                         {% for feature in item.features %}
                         <li>{{ feature }}</li>
@@ -29,12 +29,18 @@
                 </div>
                 <div class="payment-purchase p-b-20 flex-c">
                     <div>
+                        {% if closed %}
+                        <button class="btn btn-lg btn-secondary register-btn" disabled>
+                            Registration closed
+                        </button>
+                        {% else %}
                         <button
                             class="btn btn-lg btn-secondary register-btn"
                             onclick="window.location.href='{{ item.registration_link }}'"
                         >
                             Register NOW
                         </button>
+                        {% endif %}
                     </div>
                 </div>
             </div>

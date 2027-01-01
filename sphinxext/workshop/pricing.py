@@ -25,6 +25,7 @@ class PricingListDirective(SphinxDirective):
         "section_subtitle": directives.unchanged,
         "wrap_section": directives.flag,
         "footer": directives.unchanged,
+        "closed": directives.flag,
     }
 
     def run(self):
@@ -89,6 +90,7 @@ class PricingListDirective(SphinxDirective):
                 wrap_section="wrap_section" in self.options,
                 footer=self.options.get("footer", ""),
                 registration_state=registration_state,
+                closed="closed" in self.options,
             )
 
             # Create a raw HTML node with the rendered content
